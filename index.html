@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="is-entry">
+    <!-- Entry / Splash -->
+    <div id="entry-page" aria-label="Entry screen">
+      <div class="stopmotion" aria-hidden="true">
+        <div class="bg-type" aria-hidden="true">
+          <span>PORTFOLIO</span>
+        </div>
+
+        <div class="tape" aria-hidden="true">
+          <!-- IMPORTANT: These MUST point to your own portfolio images (local files in this project). -->
+          <div class="tile t1">
+            <img class="tile-img" alt="" src="./assets/IMG_0631.jpg" loading="eager" decoding="async" />
+            <button class="tile-gem" type="button" aria-label="Enter">
+              <span class="star" aria-hidden="true">★</span>
+            </button>
+          </div>
+
+          <div class="tile t2">
+            <img class="tile-img" alt="" src="./assets/IMG_7075.jpg" loading="eager" decoding="async" />
+            <button class="tile-gem" type="button" aria-label="Enter">
+              <span class="star" aria-hidden="true">★</span>
+            </button>
+          </div>
+
+          <div class="tile t3">
+            <img class="tile-img" alt="" src="./assets/IMG_7254.jpg" loading="eager" decoding="async" />
+            <button class="tile-gem" type="button" aria-label="Enter">
+              <span class="star" aria-hidden="true">★</span>
+            </button>
+          </div>
+
+          <div class="tile t4">
+            <img class="tile-img" alt="" src="./assets/499F0C0C-CC30-43EC-BA5F-299A18A29B02.JPG" loading="eager" decoding="async" />
+            <button class="tile-gem" type="button" aria-label="Enter">
+              <span class="star" aria-hidden="true">★</span>
+            </button>
+          </div>
+
+          <div class="tile t5">
+            <img class="tile-img" alt="" src="./assets/IMG_7073_Original.jpg" loading="eager" decoding="async" />
+            <button class="tile-gem" type="button" aria-label="Enter">
+              <span class="star" aria-hidden="true">★</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="scanlines" aria-hidden="true"></div>
+        <div class="film-grain" aria-hidden="true"></div>
+        <div class="vignette" aria-hidden="true"></div>
+      </div>
+
+      <div id="flash" aria-hidden="true"></div>
+    </div>
+
+    <!-- Main site -->
+    <main id="main-site" class="is-hidden" aria-hidden="true">
+      <header class="topbar">
+        <a class="topbar-brand" href="./index.html">Portfolio</a>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a class="topbar-link is-active" href="#projects" aria-current="page">Work</a>
+          <a class="topbar-link" href="#about">About</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-left">
+          <h1 class="hero-title" aria-label="Hello, I am Ireoluwatomi Ogunsan">
+            <span id="typewriter" data-text="HELLO,I AM IREOLUWATOMI OGUNSAN"></span><span class="caret" aria-hidden="true"></span>
+          </h1>
+
+          <p class="hero-sub">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <p class="hero-sub">
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+          <p class="hero-sub">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+          </p>
+        </div>
+
+        <div class="hero-right" aria-hidden="true">
+          <!-- Swap this image for your hero photo -->
+          <div class="collage">
+            <img class="collage-base" alt="" src="./assets/IMG_7254.jpg" loading="lazy" decoding="async" />
+            <img class="collage-piece p1" alt="" src="./assets/IMG_7254.jpg" loading="lazy" decoding="async" />
+            <img class="collage-piece p2" alt="" src="./assets/IMG_7254.jpg" loading="lazy" decoding="async" />
+            <img class="collage-piece p3" alt="" src="./assets/IMG_7254.jpg" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="grid" aria-label="Projects">
+        <article class="card stagger">
+          <h2>Project One</h2>
+          <p>Interactive Web Experience</p>
+        </article>
+        <article class="card stagger">
+          <h2>Project Two</h2>
+          <p>Brand System + Motion</p>
+        </article>
+        <article class="card stagger">
+          <h2>Project Three</h2>
+          <p>Editorial / Case Study</p>
+        </article>
+        <article class="card stagger">
+          <h2>Project Four</h2>
+          <p>3D / WebGL Experiment</p>
+        </article>
+        <article class="card stagger">
+          <h2>Project Five</h2>
+          <p>Product UI</p>
+        </article>
+        <article class="card stagger">
+          <h2>Project Six</h2>
+          <p>Concept + Prototype</p>
+        </article>
+      </section>
+
+      <!-- About (embedded node narrative; part of the same scroll) -->
+      <section id="about" class="about about-home" aria-label="About me">
+        <header class="about-intro">
+          <p class="about-kicker">About</p>
+          <h2 class="about-title">A guided path.</h2>
+          <p class="about-lede">
+            After the work, meet the person—one checkpoint at a time.
+          </p>
+        </header>
+
+        <div class="about-path-wrap" aria-hidden="true">
+          <svg class="about-path-svg" viewBox="0 0 100 1000" preserveAspectRatio="none">
+            <path
+              class="about-path-line"
+              d="M50 40
+                 C 22 140, 78 220, 50 320
+                 C 26 420, 74 520, 50 620
+                 C 20 720, 80 800, 50 920"
+            />
+
+            <circle class="about-node-dot is-active" data-node="soft-skills" cx="50" cy="120" r="4.2" />
+            <circle class="about-node-dot" data-node="education" cx="50" cy="320" r="4.2" />
+            <circle class="about-node-dot" data-node="languages" cx="50" cy="520" r="4.2" />
+            <circle class="about-node-dot" data-node="interests" cx="50" cy="720" r="4.2" />
+            <circle class="about-node-dot" data-node="tools" cx="50" cy="900" r="4.2" />
+          </svg>
+        </div>
+
+        <section class="node-section is-active" data-node="soft-skills">
+          <div class="node-content side-right" role="group" aria-label="Soft Skills">
+            <h3>Soft Skills</h3>
+            <p>
+              Calm under pressure, high taste, and detail-first execution. I like systems that feel invisible and experiences
+              that feel inevitable.
+            </p>
+          </div>
+        </section>
+
+        <section class="node-section" data-node="education">
+          <div class="node-content side-left" role="group" aria-label="Education">
+            <h3>Education</h3>
+            <p>
+              I learn by building: tight feedback loops, iteration, and shipping. I prefer depth over breadth, and clarity over
+              volume.
+            </p>
+          </div>
+        </section>
+
+        <section class="node-section" data-node="languages">
+          <div class="node-content side-right" role="group" aria-label="Languages">
+            <h3>Languages</h3>
+            <p>
+              A mix of technical and human languages—enough to translate ideas into interfaces, and interfaces into feelings.
+            </p>
+          </div>
+        </section>
+
+        <section class="node-section" data-node="interests">
+          <div class="node-content side-left" role="group" aria-label="Interests & Focus">
+            <h3>Interests & Focus</h3>
+            <p>
+              Minimalism, motion, and cinematic UI. Work that feels quiet, premium, and intentional—where the craft is felt more
+              than seen.
+            </p>
+          </div>
+        </section>
+
+        <section class="node-section" data-node="tools">
+          <div class="node-content side-right" role="group" aria-label="Skills / Tools">
+            <h3>Skills / Tools</h3>
+            <p>
+              Design-to-code workflow, component systems, and performance-minded interaction.
+            </p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./entry.js"></script>
+  </body>
+</html>
+
